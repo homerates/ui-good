@@ -38,7 +38,7 @@ const DOCS = [
         id: "lead-pilot",
         label: "Lead Pilot",
         icon: "📈",
-        desc: "Lead conversion pilot — HomeRates alongside your existing lead workflow, plus the questions we need answered",
+        desc: "Pilot proposal — more interaction with every lead, prospect and customer, measured in your systems",
         src: "/partnership/lead-pilot.html",
     },
 ];
