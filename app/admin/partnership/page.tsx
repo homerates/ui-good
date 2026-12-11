@@ -45,7 +45,7 @@ const DOCS = [
         id: "lead-pilot",
         label: "Lead Pilot",
         icon: "📈",
-        desc: "Sure First lead conversion pilot one-pager — where HomeRates fits in the LendingTree → Bonzo → Arive flow, five ideas, test plan, questions for Norm",
+        desc: "Sure First pilot proposal v2 — leads, prospects and existing customers; lead upload with admin assignment; metrics, timeline, questions for Norm",
         src: "/partnership/lead-pilot.html",
         tag: "Pilot Proposal",
     },

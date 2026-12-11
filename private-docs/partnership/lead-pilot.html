@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Lead Conversion Pilot — Sure First Lending</title>
+<title>Pilot Proposal — Sure First Lending</title>
 <style>
   :root {
     --ink: #0f172a;
@@ -121,6 +121,22 @@
     section, .questions, tr { break-inside: avoid; }
   }
 </style>
+<style>
+  td.aud { color: var(--ink); font-weight: 700; width: 15%; }
+  td.ev { width: 27%; font-size: 12px; }
+  td.msg { width: 24%; font-style: italic; color: var(--ink); }
+  td.stage { color: var(--ink); font-weight: 600; width: 22%; }
+  td.where { color: var(--weak); width: 18%; }
+  td.num { font-weight: 700; color: var(--accent); white-space: nowrap; }
+  td.old { color: var(--weak); text-decoration: line-through; text-decoration-color: #cbd5e1; width: 42%; }
+  .note { font-size: 12px; color: var(--weak); margin-top: 8px; }
+  .heard { background: var(--wash); border-radius: 6px; padding: 14px 16px; display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  .heard h3 { font-size: 11px; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; color: var(--ink); margin-bottom: 6px; }
+  .heard p { font-size: 12.5px; }
+  .heard b { color: var(--ink); }
+  .sources { font-size: 10.5px; color: var(--weak); }
+  @media (max-width: 680px) { .heard { grid-template-columns: 1fr; } }
+</style>
 </head>
 <body>
 <main class="page">
@@ -129,17 +145,29 @@
     <div class="masthead">
       <img src="https://chat.homerates.ai/assets/homerates-email-logo.png" alt="HomeRates.Ai">
       <div class="meta">
-        <div class="pill">Draft for discussion</div>
-        <div>Prepared for Sure First Lending · November 2026 · Confidential</div>
+        <div class="pill">Draft for discussion · v2</div>
+        <div>Prepared for Sure First Lending · December 2026 · Confidential</div>
       </div>
     </div>
-    <h1>Lead Conversion Pilot: HomeRates alongside your existing lead workflow</h1>
+    <h1>Pilot Proposal: more interaction with every lead, prospect and customer</h1>
     <p class="lede">
-      Every LendingTree lead is also called by several other lenders, and most never pick up.
-      <strong>Speed is already solved by SELA. The remaining gap is giving a rate-shopper a reason to trust Sure First over everyone else calling.</strong>
-      HomeRates fills that gap without replacing anything you already run.
+      <strong>The goal: more two-way interaction at every stage, from the first lead touch to funding and beyond, measured in the numbers Sure First already tracks.</strong>
+      HomeRates works alongside Bonzo, SELA, RingCentral and Arive. Nothing gets replaced.
     </p>
   </header>
+
+  <div class="heard">
+    <div>
+      <h3>What we heard from you</h3>
+      <p>Measure it with your existing metrics, from leads that never convert through to funded loans.
+      Leads are assigned by a broker or manager, never LO to LO. And it has to move quickly: days and weeks, not months.</p>
+    </div>
+    <div>
+      <h3>What the research says</h3>
+      <p><b>Speed and volume no longer win.</b> Fast contact is now expected, not an edge. Unsolicited offers, often dozens per borrower, accounted for at most 3.5% of homebuyers' loans.
+      <b>Useful guidance does:</b> borrowers who rated their lender's guidance highly were 2.3x more likely to say they'd use that lender again.</p>
+    </div>
+  </div>
 
   <section>
     <h2>Where HomeRates fits</h2>
@@ -148,80 +176,117 @@
       <div class="arrow">→</div>
       <div class="node"><b>Bonzo</b><span>CRM, texts, emails</span></div>
       <div class="arrow">↔</div>
-      <div class="node hr"><b>HomeRates</b><span>Scenario, quotes, brief</span></div>
+      <div class="node hr"><b>HomeRates</b><span>Leads, tools, alerts</span></div>
       <div class="arrow">→</div>
-      <div class="node"><b>Arive</b><span>LOS, one-button send</span></div>
+      <div class="node"><b>Arive</b><span>LOS</span></div>
       <div class="arrow">→</div>
       <div class="node"><b>UWM + lenders</b><span>Pricing, funding</span></div>
     </div>
     <p class="flow-note">
-      <strong>One connection point: Bonzo.</strong> SELA, RingCentral and Arive stay exactly as they are.
-      HomeRates never calls or texts a borrower itself. Every message still goes out from Bonzo, under Sure First's name and existing consent.
+      <strong>One connection point: Bonzo.</strong> Every message, including the alerts a borrower asks for, goes out from Sure First or the borrower's own LO.
+      HomeRates never contacts a borrower directly.
     </p>
   </section>
 
   <section>
-    <h2>Five ideas, each aimed at a known lead-buyer problem</h2>
+    <h2>Three audiences, one approach: give each person something about their own numbers</h2>
     <div class="table-wrap">
       <table>
-        <thead>
-          <tr><th>The problem</th><th>What HomeRates adds</th><th>Needs Bonzo access?</th></tr>
-        </thead>
+        <thead><tr><th>Audience</th><th>What they respond to</th><th>What HomeRates provides</th><th>The message that replaces "call me back"</th></tr></thead>
         <tbody>
           <tr>
-            <td class="pain">Every lender sends the same "call me back" text</td>
-            <td class="idea"><b>Personal scenario page.</b> A Sure First–branded page built from the lead's own details: payment, cash to close, county loan limits, FHA vs. conventional, and today's market rate range with a cited source. The text becomes "Here's your scenario at today's rates."</td>
-            <td class="when"><span class="tag now">No, to start</span></td>
+            <td class="aud">New leads</td>
+            <td class="ev">Clear guidance on cost, not another call. 57% of buyers who use AI use it to estimate their payment and affordability. Only 4% use it to apply.</td>
+            <td class="idea"><b>Personal scenario page</b> with payment, cash to close and today's market range, every figure sourced.
+              <b>Quote explainer:</b> points, fees and APR side by side against the market benchmark.
+              <b>Contact preferences</b> the borrower controls.</td>
+            <td class="msg">"Here's your scenario at today's rates, and how to compare any quote you get."</td>
           </tr>
           <tr>
-            <td class="pain">"Another lender quoted me lower"</td>
-            <td class="idea"><b>Quote checker.</b> The borrower enters every quote they've received, Sure First's included. HomeRates compares APR, points cost and break-even against the market benchmark. It's honest, and the LO who offered it becomes the trusted one.</td>
-            <td class="when"><span class="tag now">No</span></td>
+            <td class="aud">Prospects not ready yet</td>
+            <td class="ev">Messages set off by the borrower's own actions get ~3.5x the engagement of mass emails, with a third of the unsubscribes.</td>
+            <td class="idea"><b>Rate Watch</b> on a target the borrower sets: a rate, a payment or a price.
+              <b>Scenario updates</b> when their own numbers change.</td>
+            <td class="msg">"The payment you were waiting for, $2,850, is now within reach."</td>
           </tr>
           <tr>
-            <td class="pain">LOs call back cold, with no context</td>
-            <td class="idea"><b>Pre-call brief in Bonzo.</b> When a lead lands, a note appears with the scenario, market range, a likely program fit and suggested talking points.</td>
-            <td class="when"><span class="tag later">Yes</span></td>
-          </tr>
-          <tr>
-            <td class="pain">Leads that aren't ready go cold and buy elsewhere later</td>
-            <td class="idea"><b>Rate Watch.</b> The borrower sets their own target payment or rate. When the market reaches it, they get a Sure First–branded alert with one button: "Talk to my loan officer." It keeps aged leads, where most of the spend sits, alive for months.</td>
-            <td class="when"><span class="tag now">No</span></td>
-          </tr>
-          <tr>
-            <td class="pain">Borrowers distrust lead-gen callers</td>
-            <td class="idea"><b>Ask-first questions + a no-tracking promise.</b> The borrower can send Sure First structured questions on costs, process and lock policy before committing. HomeRates never reports when a borrower opens a page. The LO hears only what the borrower chooses to send.</td>
-            <td class="when"><span class="tag now">No</span></td>
+            <td class="aud">Existing customers</td>
+            <td class="ev">86% say they'd return, but only 20–35% of refinancing borrowers stay with their lender. Retention is highest on recent loans (45% for 2024 loans vs 17% for 2021).</td>
+            <td class="idea"><b>Refinance-ready alert</b> when the client's own rate sits about 0.75 points or more above market, with savings and cost shown.
+              <b>Annual review</b> of what changed for them.
+              <b>Escrow, tax and insurance explainers</b> (58% saw their escrow payment rise).</td>
+            <td class="msg">"Your rate is 0.8 points above today's market. Here's what refinancing would save, and what it would cost."</td>
           </tr>
         </tbody>
       </table>
     </div>
+    <p class="note">Wording and figures above are examples. Every borrower-facing figure is a sourced market estimate for education, never a rate commitment.</p>
   </section>
 
   <div class="cols">
     <section>
-      <h2>How we'd test it</h2>
-      <ol class="steps">
-        <li><span class="when">Weeks 1–2</span><span><b>Manual pilot.</b> An LO enters a lead's basics and gets a branded link to paste into their Bonzo text. No integration. 30–50 leads.</span></li>
-        <li><span class="when">Weeks 3–6</span><span><b>Connect Bonzo.</b> Scenario page and pre-call brief are created automatically, and the link fills into existing sequences.</span></li>
-        <li><span class="when">Weeks 7–12</span><span><b>Full set.</b> Quote checker, Rate Watch and ask-first questions are live on every lead.</span></li>
-      </ol>
-      <div class="measure">
-        <b>Measured in your systems, not ours.</b> Alternate leads get the HomeRates sequence vs. your current one.
-        We compare contact rate, reply rate and applications in Arive. Funded-loan lift takes longer to prove at a ~2% baseline.
-        For example, at 500 leads a month, 2% → 3% is 10 → 15 funded loans.
-      </div>
+      <h2>Lead management, built in</h2>
+      <ul class="plain">
+        <li><b>Upload leads in bulk</b> from a LendingTree or Bonzo export.</li>
+        <li><b>A master administrator assigns and reassigns</b> leads: a broker, owner or manager. LOs can't reassign among themselves.</li>
+        <li><b>Each LO sees only their own leads.</b> Every assignment is recorded: who, to whom and when.</li>
+        <li><b>Credit, income and SSN fields are dropped on upload</b> and never stored.</li>
+      </ul>
     </section>
+    <section>
+      <h2>What we stop sending</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Today</th><th>Replaced by</th></tr></thead>
+          <tbody>
+            <tr><td class="old">"Your mortgage questions are waiting"</td><td>Their own scenario, ready to open</td></tr>
+            <tr><td class="old">"Rates dropped to X%" sent to everyone</td><td>An alert only when <i>their</i> number is hit</td></tr>
+            <tr><td class="old">Generic newsletters</td><td>An annual review of their own loan</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">Mass "rates are low" emails get the most unsubscribes and risk the spam folder, which hurts every email you send after them.</p>
+    </section>
+  </div>
 
+  <section>
+    <h2>Measured in your systems</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Stage</th><th>Metric</th><th>Measured in</th></tr></thead>
+        <tbody>
+          <tr><td class="stage">Lead received</td><td>Leads per month, cost per lead (baseline)</td><td class="where">LendingTree, Bonzo</td></tr>
+          <tr><td class="stage">Contact and engagement</td><td>Contact rate, reply rate, questions sent, Rate Watch sign-ups</td><td class="where">SELA, Bonzo, HomeRates</td></tr>
+          <tr><td class="stage">Application</td><td>Applications per lead, days from lead to application</td><td class="where">Arive</td></tr>
+          <tr><td class="stage">Funded</td><td>Funded rate, pull-through, cost per funded loan</td><td class="where">Arive, UWM</td></tr>
+          <tr><td class="stage">Not yet converted</td><td>Older leads that come back; alerts that turn into a conversation</td><td class="where">Bonzo</td></tr>
+          <tr><td class="stage">Existing customers</td><td>Clients who refinance or buy again with Sure First</td><td class="where">Arive</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">Alternate leads get the HomeRates approach, and the rest stay on today's sequence: same LOs, same weeks, compared against a 3-month baseline.
+    Contact, reply and application rates move first. Funded-loan lift takes longer: at 500 leads a month, 2% → 3% is 10 → 15 funded loans.
+    Engagement counts only what borrowers choose to do. We never track when someone opens a page.</p>
+  </section>
+
+  <div class="cols">
+    <section>
+      <h2>Timeline</h2>
+      <ol class="steps">
+        <li><span class="when">Stage 1</span><span><b>Branded scenario page and quote explainer</b> for new leads, with LOs pasting the link manually. Starts when we have your logo, NMLS ID and licensed states.</span></li>
+        <li><span class="when">Stage 2</span><span><b>Bulk lead upload, admin assignment and Rate Watch.</b> Starts with a sample lead export and your administrator's name.</span></li>
+        <li><span class="when">Stage 3</span><span><b>Bonzo connection and the existing-customer program.</b> Starts once Bonzo API access is in place.</span></li>
+      </ol>
+      <p class="note">Each stage takes days to weeks depending on scope, not months. <b>California first.</b> Branding, disclosures and licensing details are set per state, so Nevada, Arizona, Colorado and other states where your LOs are licensed can be switched on without rebuilding.</p>
+    </section>
     <section>
       <h2>Our commitments</h2>
       <ul class="plain">
-        <li><b>Nothing to replace.</b> Bonzo, SELA, RingCentral and Arive stay as they are.</li>
-        <li><b>Sure First's brand, NMLS ID and required disclosures</b> on every borrower page, plus HomeRates' educational disclaimer.</li>
-        <li><b>No credit scores or SSNs stored.</b> Credit fields are dropped on arrival, and borrowers pick their own credit range on the page.</li>
-        <li><b>No borrower tracking.</b> The LO sees only what the borrower chooses to send.</li>
-        <li><b>Flat software fee only.</b> Never paid per lead or per loan. To be confirmed with compliance counsel.</li>
-        <li><b>The test must earn its place.</b> If your LOs don't keep using it on their own by week 2, we change it before building more.</li>
+        <li><b>Nothing to replace.</b> Your stack stays as it is.</li>
+        <li><b>Sure First's brand, NMLS ID and disclosures</b> on every borrower page, plus HomeRates' educational disclaimer.</li>
+        <li><b>No borrower tracking.</b> LOs see only what borrowers choose to send.</li>
+        <li><b>Flat software fee only.</b> Never paid per lead or per loan, to be confirmed with compliance counsel.</li>
+        <li><b>It must earn its place.</b> If LOs don't use it on their own by week 2 of each stage, we change it before building more.</li>
       </ul>
     </section>
   </div>
@@ -229,22 +294,23 @@
   <section class="questions">
     <h2>What we need from you</h2>
     <ol>
-      <li><b>Bonzo:</b> which plan, are the API and webhooks turned on, and who has admin access?</li>
-      <li><b>Lead fields:</b> which LendingTree fields come through to Bonzo? A sample with personal details removed would help.</li>
-      <li><b>Volume and baseline:</b> leads per month, cost per lead, current contact rate and funded rate.</li>
-      <li><b>Pilot team:</b> how many LOs, and who will give honest feedback?</li>
-      <li><b>Current messaging:</b> what does your Bonzo text and email sequence say today?</li>
-      <li><b>SELA:</b> does it also leave texts or voicemails? We shouldn't double up on messages.</li>
-      <li><b>LendingTree terms:</b> the borrower consent wording, and whether lead data can be processed by a third-party tool.</li>
+      <li><b>Baseline numbers:</b> leads per month, cost per lead, contact, application and funded rates for the last 3 months.</li>
       <li><b>Branding:</b> Sure First logo, NMLS ID and licensed states.</li>
-      <li><b>Success:</b> what would make you and your LOs call this a win at 90 days?</li>
+      <li><b>Lead export:</b> a sample LendingTree or Bonzo export with personal details removed.</li>
+      <li><b>Administrator:</b> who assigns leads, and which LOs join the pilot.</li>
+      <li><b>Bonzo:</b> your plan, whether the API and webhooks are on, and who has admin access.</li>
+      <li><b>LendingTree terms:</b> confirmation that lead data can be processed by a third-party tool.</li>
+      <li><b>Existing customers, for your compliance review:</b> can past-client loan details (rate and close date) be shared with HomeRates for the refinance-ready alert?</li>
+      <li><b>Success at 90 days:</b> the number that would make this a win for you.</li>
     </ol>
   </section>
 
   <footer>
-    Draft framework for discussion only. Not an offer or commitment by either party. All rate figures shown to borrowers are market estimates for education, not a rate commitment.
+    <p>Draft framework for discussion only. Not an offer or commitment by either party. Timelines are estimates that depend on scope and on receiving the inputs above.
+    All rate figures shown to borrowers are market estimates for education, not a rate commitment.</p>
+    <p class="sources" style="margin-top:6px">Sources: GAO-27-108874 (Oct 2026), trigger-lead outcomes; J.D. Power 2025 U.S. Mortgage Origination and 2025–26 Servicer Satisfaction Studies; ICE Mortgage Monitor (2025–26), retention by loan year;
+    Bank of America Homebuyer Insights (2026) and Bankrate/YouGov (Nov 2026), AI use; MoEngage 2025 North America benchmarks, financial-services email.</p>
   </footer>
-
 </main>
 </body>
 </html>
